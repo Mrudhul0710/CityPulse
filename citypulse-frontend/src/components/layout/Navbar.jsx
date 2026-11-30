@@ -32,6 +32,9 @@ export function Navbar() {
               <Link to="/report" className="text-ink hover:text-pine">
                 Report an issue
               </Link>
+              <Link to="/assistant" className="text-ink hover:text-pine">
+                Assistant
+              </Link>
               {(user.role === ROLES.ADMIN) && (
                 <Link to="/departments" className="text-ink hover:text-pine">
                   Departments

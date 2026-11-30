@@ -7,6 +7,7 @@ import { IssuesListPage } from "./pages/IssuesListPage.jsx";
 import { ReportIssuePage } from "./pages/ReportIssuePage.jsx";
 import { IssueDetailPage } from "./pages/IssueDetailPage.jsx";
 import { DepartmentsPage } from "./pages/DepartmentsPage.jsx";
+import { AssistantPage } from "./pages/AssistantPage.jsx";
 import { NotFoundPage } from "./pages/NotFoundPage.jsx";
 import { ROLES } from "./constants.js";
 
@@ -49,6 +50,14 @@ export default function App() {
             element={
               <ProtectedRoute roles={[ROLES.ADMIN]}>
                 <DepartmentsPage />
+              </ProtectedRoute>
+            }
+          />
+          <Route
+            path="/assistant"
+            element={
+              <ProtectedRoute>
+                <AssistantPage />
               </ProtectedRoute>
             }
           />
